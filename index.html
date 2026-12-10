@@ -73,6 +73,15 @@
   footer{padding:26px 0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 
+
+  .samples{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px;max-width:640px}
+  .sample{text-decoration:none;display:flex;flex-direction:column;gap:4px}
+  .thumb{aspect-ratio:4/3;overflow:hidden;background:#fff;border:1px solid var(--line);margin-bottom:10px;transition:.25s}
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+  .sample:hover .thumb{border-color:var(--olive);box-shadow:0 10px 24px rgba(78,84,53,.14);transform:translateY(-2px)}
+  .s-title{font-weight:700;color:var(--olive);font-size:15px}
+  .s-title::after{content:" ↗"}
+  .s-meta{font-size:14px;color:var(--muted);line-height:1.45}
   #experience{padding-top:0}
   .roles{border-top:1px solid var(--line)}
   .role{display:grid;grid-template-columns:150px 1fr;gap:40px;padding:30px 0;border-bottom:1px solid var(--line)}
@@ -82,7 +91,7 @@
   .role p{color:#3c3b37;max-width:64ch}
   .facts{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
   .facts span{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-  @media (max-width:720px){.role{grid-template-columns:1fr;gap:6px}.facts{grid-template-columns:1fr;gap:24px}}
+  @media (max-width:720px){.samples{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:6px}.facts{grid-template-columns:1fr;gap:24px}}
   @media (max-width:720px){
     .wrap{padding:0 22px}
     nav ul{display:none}
@@ -93,6 +102,32 @@
     .num{margin:0}
     .mark svg{width:52px;height:52px}
     .mark::after{display:none}
+  }
+
+  @media print{
+    @page{size:A4;margin:14mm 0 14mm}
+    body{font-size:12.5px;background:#fff}
+    .bar,nav ul,.actions,.hero .btn{display:none}
+    .wrap{max-width:none;padding:0 16mm}
+    .reveal{opacity:1!important;transform:none!important}
+    nav{padding:0 0 10px}
+    .hero{padding:10px 0 24px}
+    h1{font-size:38px}
+    .lede{font-size:14px;margin-top:12px}
+    section{padding:24px 0}
+    .item{grid-template-columns:90px 1fr;gap:22px;padding:20px 0;break-inside:avoid}
+    .mark svg{width:46px;height:46px}.mark::after{height:70px;top:14px}
+    h3{font-size:19px}.org{font-size:12.5px;margin:3px 0 8px}
+    .contrib{font-size:12.5px}
+    .samples{gap:16px;max-width:420px;margin-top:14px}
+    .s-meta{font-size:11px}
+    .role{grid-template-columns:90px 1fr;gap:22px;padding:14px 0;break-inside:avoid}
+    h4{font-size:16px}
+    #experience{break-before:page;padding-top:0}
+    .contact{background:none;color:var(--ink);padding:20px 0;break-inside:avoid}
+    .contact h2{color:var(--ink);font-size:24px}.contact p{color:var(--muted)}
+    .print-contact{display:block!important;margin-top:10px;font-weight:700;color:var(--olive)}
+    footer{padding:10px 0}
   }
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
@@ -154,7 +189,18 @@
         <div class="org">SALAR International / DeaLoG Project</div>
         <p>Development of bilingual communication products presenting project achievements, key milestones and complex policy developments through accessible visual and editorial formats.</p>
         <p class="contrib"><b>My contribution:</b> Concept development, information gathering and synthesis, copywriting, editing and visual design.</p>
-        <!-- Links to Google Drive samples go here -->
+        <div class="samples">
+          <a class="sample" href="https://stella-terteryan.vercel.app/samples/DeaLoG_Results_Roadmap_2022-2026.pdf" target="_blank" rel="noopener">
+            <div class="thumb tall"><img src="samples/roadmap.jpg" alt="DeaLoG results roadmap infographic, 2022–2026" loading="lazy"></div>
+            <span class="s-title">Results Roadmap 2022–2026</span>
+            <span class="s-meta">Infographic visualising four years of project milestones · EN / HY</span>
+          </a>
+          <a class="sample" href="https://stella-terteryan.vercel.app/samples/DeaLoG_Project_One-Pager.pdf" target="_blank" rel="noopener">
+            <div class="thumb"><img src="samples/onepager.jpg" alt="DeaLoG project one-pager" loading="lazy"></div>
+            <span class="s-title">Project One-Pager</span>
+            <span class="s-meta">Overview, objectives, strategies and partners · EN / HY</span>
+          </a>
+        </div>
       </div>
     </article>
     <article class="item reveal">
@@ -242,6 +288,7 @@
   <div class="wrap">
     <h2>Let’s talk about your next communications project</h2>
     <p>Available for communications, editorial and storytelling roles in international development and the public sector. Working languages: English, Armenian, Russian, German.</p>
+    <p class="print-contact" style="display:none">terteryan.stella@icloud.com · +374 98 232351 · stella-terteryan.vercel.app</p>
     <div class="actions">
       <a class="btn primary" href="mailto:terteryan.stella@icloud.com">Email me</a>
       <a class="btn" href="Stella_Terteryan_Portfolio.pdf" download>Download PDF</a>
