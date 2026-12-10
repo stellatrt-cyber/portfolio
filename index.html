@@ -70,6 +70,8 @@
   .contact .actions .btn{border-color:#f5f2eb;color:#f5f2eb}
   .contact .actions .btn.primary{background:#f5f2eb;color:var(--olive-dark)}
   .contact .actions .btn:hover{background:#fff;color:var(--olive-dark)}
+  footer a{text-decoration:none;color:var(--olive)}
+  .print-only{display:none}
   footer{padding:26px 0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 
@@ -127,7 +129,8 @@
     .contact{background:none;color:var(--ink);padding:20px 0;break-inside:avoid}
     .contact h2{color:var(--ink);font-size:24px}.contact p{color:var(--muted)}
     .print-contact{display:block!important;margin-top:10px;font-weight:700;color:var(--olive)}
-    footer{padding:10px 0}
+    footer{padding:10px 0;border-top:1px solid var(--line);margin-top:16px}
+    .print-only{display:inline}
   }
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
@@ -142,7 +145,6 @@
     <ul>
       <li><a href="#work">Selected work</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
       <li><a href="Stella_Terteryan_Portfolio.pdf" download>PDF</a></li>
     </ul>
   </nav>
@@ -284,20 +286,10 @@
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Let’s talk about your next communications project</h2>
-    <p>Available for communications, editorial and storytelling roles in international development and the public sector. Working languages: English, Armenian, Russian, German.</p>
-    <p class="print-contact" style="display:none">terteryan.stella@icloud.com · +374 98 232351 · stella-terteryan.vercel.app</p>
-    <div class="actions">
-      <a class="btn primary" href="mailto:terteryan.stella@icloud.com">Email me</a>
-      <a class="btn" href="Stella_Terteryan_Portfolio.pdf" download>Download PDF</a>
-    </div>
-  </div>
-</section>
+
 
 <div class="wrap">
-  <footer><span>© 2026 Stella Terteryan</span><span>Yerevan, Armenia</span></footer>
+  <footer><span>© 2026 Stella Terteryan · Yerevan, Armenia</span><span><a href="mailto:terteryan.stella@icloud.com">terteryan.stella@icloud.com</a><span class="print-only"> · +374 98 232351 · stella-terteryan.vercel.app</span></span></footer>
 </div>
 
 <script>
